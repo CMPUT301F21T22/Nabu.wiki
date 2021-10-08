@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/My%20Day%20(Habit%20Incomplete).svg)
+![](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/My%20Day%20(Habit%20Complete).svg)
