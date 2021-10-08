@@ -2,4 +2,4 @@
 - Maintain details of a habit
 
 **Collaborators:**
-- [[Habit Entry]]
+- [[CRC: Habit Entry]]
