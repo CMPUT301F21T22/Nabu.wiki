@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/Habits%20(Habit%20Event%20Delete%20Confirmation).svg)
