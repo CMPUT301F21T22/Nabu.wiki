@@ -1,9 +1,7 @@
-**Responsibilities:**
+Responsibilities:
 - Gathers details of user's habit entry
 - Gathers date and time of habit entry
 
-**Collaborators:**
+Collaborators:
 - [[CRC: Habit]]
-
----
 
