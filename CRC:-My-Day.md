@@ -6,3 +6,5 @@ Requirements:
 Collaborators:
 * [[CRC: Habit Occurrence]]
 * [[CRC: Habit Progress]]
+* [[CRC: Habit]]
+* [[CRC: Habit Event]]
