@@ -6,10 +6,10 @@ Responsibilities:
 
 Collaborators:
 - [[CRC: Habit]]
-- [[CRC: Habit Entry]]
+- [[CRC: Habit Event]]
 - [[CRC: Habit Event List]]
 - [[CRC: Habit List]]
-- [[CRC: Habit Location]]
+- [[CRC: Habit Entry Location]]
 - [[CRC: Habit Occurrence]]
 - [[CRC: Habit Progress]]
 
