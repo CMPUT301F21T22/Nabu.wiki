@@ -9,7 +9,7 @@ Collaborators:
 - [[CRC: Habit Event]]
 - [[CRC: Habit Event List]]
 - [[CRC: Habit List]]
-- [[CRC: Habit Entry Location]]
+- [[CRC: Habit Event Location]]
 - [[CRC: Habit Occurrence]]
 - [[CRC: Habit Progress]]
 
