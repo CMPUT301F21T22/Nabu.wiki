@@ -6,6 +6,7 @@ Responsibilities:
 * Organizes list whenever it is updated
 * Stores a String variable called "category" that can be used to identify itself
 * Allows for user to edit category
+* Allows for the deletion of all habits and their habit
 
 
 Collaborators:
