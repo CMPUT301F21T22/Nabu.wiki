@@ -3,3 +3,4 @@ Responsibilities:
 - Allows user to send confirmation to remove previously selected "friend"
 
 Collaborators:
+- [[CRC: Social Fragment]]
