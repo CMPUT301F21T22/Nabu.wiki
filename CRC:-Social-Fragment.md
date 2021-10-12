@@ -10,3 +10,4 @@ Responsibilities:
 Collaborators:
 
 * [[CRC: Add Friend Fragment]]
+* [[CRC: Remove Friend Fragment]]
