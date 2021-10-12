@@ -3,3 +3,4 @@ Responsibilities:
 * Allows for the removal of Habit Events from the list
 
 Collaborators:
+* [[CRC: Habit]]
