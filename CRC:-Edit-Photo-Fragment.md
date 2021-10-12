@@ -1,4 +1,5 @@
 Responsibilities:
 - Take user input to remove or select a new photo
 
-Collaborators
+Collaborators:
+- [[CRC: Habit Event]]
