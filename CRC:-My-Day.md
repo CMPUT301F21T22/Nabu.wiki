@@ -4,3 +4,5 @@ Requirements:
 - Allows user input to mark if they have done a task or not
 
 Collaborators:
+* [[CRC: Habit Occurrence]]
+* [[CRC: Habit Progress]]
