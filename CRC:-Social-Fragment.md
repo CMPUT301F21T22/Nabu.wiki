@@ -8,3 +8,5 @@ Responsibilities:
 * Holds a list of users that are "friends"
 
 Collaborators:
+
+* [[CRC: Add Friend Fragment]]
