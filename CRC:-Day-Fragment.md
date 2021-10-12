@@ -5,3 +5,6 @@ Responsibilities:
 
 Collaborators:
 - [[CRC: Habit]]
+- [[CRC: Habit List]]
+- [[CRC: Habit Occurrence]]
+- [[CRC: Habit Progress]]
