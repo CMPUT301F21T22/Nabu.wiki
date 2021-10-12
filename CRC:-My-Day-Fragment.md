@@ -8,4 +8,4 @@ Collaborators:
 * [[CRC: Habit Progress]]
 * [[CRC: Habit]]
 * [[CRC: Habit Event]]
-- [[CRC: Habit List]]
+* [[CRC: Habit List]]
