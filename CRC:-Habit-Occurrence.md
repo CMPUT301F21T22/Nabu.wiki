@@ -1,5 +1,5 @@
 Responsibilities:
-* allows the users to assign habits to the days of the week they should occur
+* Allows the users to assign habits to the days of the week they should occur
 
 
 Collaborators:
