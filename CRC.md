@@ -17,6 +17,19 @@ Collaborators:
 - [Habit Event](#habit-event)
 - [Habit Occurrence](#habit-occurrence)
 
+## Habit List
+
+Responsibilities:
+- Stores a list of habits to display
+- Allows for user to add habits to list
+- Allows for user to delete habits from list
+- Allows for user to edit list
+- Organizes list whenever it is updated
+- Allows for the deletion of all habits and their habit
+
+Collaborators:
+- [[CRC: Habit]]
+
 ## Habit Event
 
 Responsibilities:
