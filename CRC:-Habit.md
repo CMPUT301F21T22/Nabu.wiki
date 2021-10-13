@@ -2,7 +2,7 @@ Responsibilities:
 - Maintain details of a habit
 
 Collaborators:
-- [[CRC: Habit Entry]]
+- [[CRC: Habit Event]]
 - [[CRC: Edit Habit Fragment]]
 
 _Merriam-Webster_ defines habit as:
