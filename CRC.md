@@ -59,6 +59,12 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 
+## User
+
+Responsibilities:
+- Stores user email
+- Stores user password (hashed and salted, or whatever format Firebase provides to us)
+
 ## Photo
 
 Responsibilities:
