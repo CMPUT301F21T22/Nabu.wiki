@@ -77,7 +77,7 @@ Collaborators:
 
 ## My Day Fragment
 
-Requirements:
+Responsibilities:
 - Displays the habits that are relevant to that day
 - Displays the progress of the last week for the habits that are relevant to that day
 - Allows user input to mark if they have done a task or not
@@ -86,6 +86,22 @@ Collaborators:
 - [Habit Occurrence](#habit-occurrence)
 - [Habit Progress](#habit-progress)
 - [Habit List](#habit-list)
+
+## Social Fragment
+
+Responsibilities:
+- Displays the habits of other users that have been allowed by the user, a.k.a. "friends"
+- Allows for the user to add habits from "friends" to their own habits
+- Allows for the user to send a request to be "friends" with another account
+- Displays a list of "friend" requests by other users
+- Allows for user to accept or reject "friend" requests
+- Allows for user to remove "friends"
+- Holds a list of users that are "friends"
+
+Collaborators:
+
+- [Add Friend Fragment](#add-friend-fragment)
+- [Confirmation Fragment](#confirmation-fragment)
 
 ## Habits Fragment
 
@@ -97,6 +113,7 @@ Responsibilities:
 
 Collaborators:
 - [Habit List](#habit-list)
+- [Confirmation Fragment](#confirmation-fragment)
 
 # Minor UI Fragments
 
