@@ -7,7 +7,7 @@ Responsibilities:
 - Collect user email & password
 
 Collaborators:
-- [[CRC: User]]
+- [User](#user)
 
 # Minor UI Fragments
 
@@ -33,5 +33,6 @@ Responsibilities:
   - Ensure Start date is valid
 
 Collaborators:
-- [[CRC: Habit]]
-- [[CRC: Habit Occurrence]]
+- [Habit](#habit)
+- [Habit Occurrence](#habit-occurrence)
+
