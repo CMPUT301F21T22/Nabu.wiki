@@ -16,9 +16,16 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 - [Habit Occurrence](#habit-occurrence)
+- Habit Progress](#habit-progress)
 
 ## Habit Occurrence
 - Maintains what days of the week a habit occurs
+
+## Habit Progress
+- Tracks how closely a user is following the plans for a habit
+
+Collaborators:
+- [Habit Occurrence](#habit-occurrence)
 
 ## Habit List
 
