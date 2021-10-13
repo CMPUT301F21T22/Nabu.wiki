@@ -3,7 +3,7 @@
 ## Friendship
 
 Responsibilities:
-- Tracks the two users who are in a Friendship relationship.
+- Tracks the two users who are in a Friendship relationship
 
 Collaborators:
 - [User](#user)
@@ -142,3 +142,9 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 - [Photo](#photo)
+
+## Confirmation Fragment
+
+Responsibilities:
+- Displays a warning message about the consequences of an action
+- Allows the user to take an affirmative action, or cancel
