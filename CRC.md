@@ -34,7 +34,7 @@ Responsibilities:
 - Allows for the addition of Habit Events from the list
 
 Collaborators:
-- [[CRC: Habit Event]]
+- [Habit Event](#habit-event)
 
 ## Photo
 
@@ -51,6 +51,17 @@ Responsibilities:
 
 Collaborators:
 - [User](#user)
+
+## Habits Fragment
+
+Responsibilities:
+- Holds the existing list of habits
+- Create new habits and stores relevant data
+- Allows the user to edit existing habits
+- Allows the deletion of existing habits
+
+Collaborators:
+- [Habit List](#habit-list)
 
 # Minor UI Fragments
 
