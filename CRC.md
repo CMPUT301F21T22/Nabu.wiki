@@ -1,3 +1,10 @@
+# Data Model
+
+## Photo
+
+Responsibilities:
+- Maintains data for a digital image
+
 # Primary UI Fragments
 
 ## Authentication Fragment
@@ -36,3 +43,11 @@ Collaborators:
 - [Habit](#habit)
 - [Habit Occurrence](#habit-occurrence)
 
+## Edit Photo Fragment
+
+Responsibilities:
+- Take user input to remove or select a new photo
+
+Collaborators:
+- [Habit Event](#habit-event)
+- [Photo](#photo)
