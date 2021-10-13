@@ -1,4 +1,15 @@
-# UI Fragments
+# Primary UI Fragments
+
+## Authentication Fragment
+
+Responsibilities:
+- Perform single sign-on authentication
+- Collect user email & password
+
+Collaborators:
+- [[CRC: User]]
+
+# Minor UI Fragments
 
 ## Add Friend Fragment
 
