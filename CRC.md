@@ -1,5 +1,13 @@
 # Data Model
 
+## Friendship
+
+Responsibilities:
+- Tracks the two users who are in a Friendship relationship.
+
+Collaborators:
+- [User](#user)
+
 ## Photo
 
 Responsibilities:
