@@ -75,6 +75,18 @@ Responsibilities:
 Collaborators:
 - [User](#user)
 
+## My Day Fragment
+
+Requirements:
+- Displays the habits that are relevant to that day
+- Displays the progress of the last week for the habits that are relevant to that day
+- Allows user input to mark if they have done a task or not
+
+Collaborators:
+- [Habit Occurrence](#habit-occurrence)
+- [Habit Progress](#habit-progress)
+- [Habit List](#habit-list)
+
 ## Habits Fragment
 
 Responsibilities:
