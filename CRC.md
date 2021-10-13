@@ -17,6 +17,9 @@ Collaborators:
 - [Habit Event](#habit-event)
 - [Habit Occurrence](#habit-occurrence)
 
+## Habit Occurrence
+- Maintains what days of the week a habit occurs
+
 ## Habit List
 
 Responsibilities:
@@ -28,7 +31,7 @@ Responsibilities:
 - Allows for the deletion of all habits and their habit
 
 Collaborators:
-- [[CRC: Habit]]
+- [Habit](#habit)
 
 ## Habit Event
 
