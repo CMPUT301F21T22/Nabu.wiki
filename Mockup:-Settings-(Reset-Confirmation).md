@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/Settings%20(Reset%20Confirmation).svg)
