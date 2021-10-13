@@ -8,6 +8,14 @@ Responsibilities:
 Collaborators:
 - [User](#user)
 
+## Habit
+
+Responsibilities:
+- Maintain details of a habit
+
+Collaborators:
+- [Habit Event](#habit-event)
+
 ## Photo
 
 Responsibilities:
