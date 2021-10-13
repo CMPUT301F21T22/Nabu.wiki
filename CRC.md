@@ -69,6 +69,15 @@ Collaborators:
 - [Habit](#habit)
 - [Habit Occurrence](#habit-occurrence)
 
+## Edit Habit Event Fragment
+
+Responsibilities:
+- Takes user input to edit the details of an event
+
+Collaborators:
+- [Habit Event](#habit-event)
+- [Edit Photo Fragment](#edit-photo-fragment)
+
 ## Edit Photo Fragment
 
 Responsibilities:
