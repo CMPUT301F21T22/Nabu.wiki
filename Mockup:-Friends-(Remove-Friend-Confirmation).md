@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/Friends%20(Remove%20Friend%20Confirmation).svg)
