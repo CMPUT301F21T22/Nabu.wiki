@@ -18,3 +18,20 @@ Responsibilities:
 
 Collaborators:
 - [User](#user)
+
+## Edit Habit Fragment
+
+Responsibilities:
+- Allows user input to edit habit details
+  - Title (String)
+  - Reason (String)
+  - Start date (Date)
+  - What days of the week it should occur (Habit Occurrence)
+- Performs validation of the habit details
+  - Ensure Title is less than 20 characters
+  - Ensure Reason is less than 30 characters
+  - Ensure Start date is valid
+
+Collaborators:
+- [[CRC: Habit]]
+- [[CRC: Habit Occurrence]]
