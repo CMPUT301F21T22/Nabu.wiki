@@ -108,6 +108,12 @@ Responsibilities:
 Collaborators:
 - [User](#user)
 
+## Confirmation Fragment
+
+Responsibilities:
+- Displays a warning message about the consequences of an action
+- Allows the user to take an affirmative action, or cancel
+
 ## Edit Habit Fragment
 
 Responsibilities:
@@ -142,9 +148,3 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 - [Photo](#photo)
-
-## Confirmation Fragment
-
-Responsibilities:
-- Displays a warning message about the consequences of an action
-- Allows the user to take an affirmative action, or cancel
