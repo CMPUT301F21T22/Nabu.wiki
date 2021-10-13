@@ -16,6 +16,16 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 
+## Habit Event
+
+Responsibilities:
+- Gathers details of user's habit event
+- Gathers date and time of habit event
+
+Collaborators:
+- [Habit](#habit)
+- [Habit List](#habit-list)
+
 ## Photo
 
 Responsibilities:
