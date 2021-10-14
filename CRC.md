@@ -31,7 +31,7 @@ Collaborators:
 
 ## Habit Occurrence
 - Maintains what days of the week a habit occurs
-  -Day List (array<int>)
+  - Day List (array<int>)
 
 Collaborators:
 - [Habit](#habit)
