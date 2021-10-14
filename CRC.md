@@ -12,6 +12,19 @@ Collaborators:
 
 Responsibilities:
 - Maintain details of a habit
+  - Title (String)
+  - Reason (String)
+  - Start Date (Date)
+  - What days of the week (String)
+    - [Habit Occurrence](#habit-occurrence)
+
+Open the Habit: 
+- View Event
+  - [Habit Event List](#habit-event-list)
+- Overflow menu
+    - Edit Habit Event button(String)
+      - [Edit Habit Event](#edit-habit-event-fragment)
+    - Delete Habit Event button(String)
 
 Collaborators:
 - [Habit Event](#habit-event)
@@ -31,11 +44,11 @@ Collaborators:
 
 Responsibilities:
 - Stores a list of habits to display separately
-- in each box
   - Title (String)
   - Reason (String)
   - Start date (Date)
-  - what days of the week (Habit Occurrence)
+  - what days of the week (String)
+    - [Habit Occurrence](#habit-occurrence)
 - Overflow menu
   - View Event button(String)
     - [Habit Event List](#habit-event-list)
@@ -49,7 +62,7 @@ Responsibilities:
   -  sorting the Habit Event by time
 - Allows for the deletion of all habits and their habit
   - Reset app
-  - [User](#user)
+    - [User](#user)
 
 ## Habit Event
 
