@@ -31,8 +31,13 @@ Collaborators:
 
 ## Habit Occurrence
 - Maintains what days of the week a habit occurs
+  -Day List (array<int>)
+
+Collaborators:
+- [Habit](#habit)
 
 ## Habit Progress
+Responsibility:
 - Tracks how closely a user is following the plans for a habit
 
 Collaborators:
