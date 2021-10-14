@@ -30,7 +30,19 @@ Collaborators:
 ## Habit List
 
 Responsibilities:
-- Stores a list of habits to display
+- Stores a list of habits to display separately in different box
+- in each box
+  - Title (String)
+  - Reason (String)
+  - Start date (Date)
+  - what days of the week (Habit Occurrence)
+- Overflow menu
+  - View Event button(String)
+    - [Habit Event List](#habit Event List)
+  -  Edit Habit button(String)
+    - [Edit Habit Fragment](#edit Habit Fragment)
+  - Delete Habit button(String)
+
 - Allows for user to add habits to list
 - Allows for user to delete habits from list
 - Allows for user to edit list
