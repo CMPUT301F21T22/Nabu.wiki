@@ -21,10 +21,6 @@ Responsibilities:
 Open the Habit: 
 - View Event
   - [Habit Event List](#habit-event-list)
-- Overflow menu
-    - Edit Habit Event button(String)
-      - [Edit Habit Event](#edit-habit-event-fragment)
-    - Delete Habit Event button(String)
 
 Collaborators:
 - [Habit Event](#habit-event)
@@ -50,11 +46,11 @@ Responsibilities:
   - what days of the week (String)
     - [Habit Occurrence](#habit-occurrence)
 - Overflow menu
-  - View Event button(String)
+  - View Event button
     - [Habit Event List](#habit-event-list)
-  - Edit Habit button(String)
+  - Edit Habit button
     - [Edit Habit Fragment](#edit-habit-fragment)
-  - Delete Habit button(String)
+  - Delete Habit button
 - Allows for user to add habits to list
   - [Edit Habit Fragment](#edit-habit-fragment)
 - Organizes list whenever it is updated
@@ -64,11 +60,21 @@ Responsibilities:
   - Reset app
     - [User](#user)
 
+Collaborators:
+- [Habit Occurrence](#habit-occurrence)
+- [Habit Event List](#habit-event-list)
+- [Edit Habit Fragment](#edit-habit-fragment)
+- [User](#user)
+
 ## Habit Event
 
 Responsibilities:
 - Gathers details of user's habit event
-- Gathers date and time of habit event
+  - Event Date(Date)
+  - Comments (String)
+  - Photo
+    - [Photo](#photo)
+  - Location
 
 Collaborators:
 - [Photo](#photo)
