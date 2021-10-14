@@ -4,6 +4,8 @@
 
 Responsibilities:
 - Tracks the two users who are in a Friendship relationship
+- Friend1(String), user email
+- Friend2(String), friend's email
 
 Collaborators:
 - [User](#user)
