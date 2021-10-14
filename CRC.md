@@ -82,9 +82,13 @@ Collaborators:
 ## Habit Event List
 
 Responsibilities:
-- Stores a list of Habit Events of a Habit in order of their creation
-- Allows for the removal of Habit Events from the list
-- Allows for the addition of Habit Events from the list
+- Stores a list of Events of a Habit in the order of their creation (String)
+  - Event Date (String)
+  - Comments (String)
+  - Photo 
+  - Location
+- Allows for the removal of an Event from the list
+- Allows for the addition of an Event to the list
 
 Collaborators:
 - [Habit Event](#habit-event)
@@ -92,8 +96,8 @@ Collaborators:
 ## User
 
 Responsibilities:
-- Stores user email
-- Stores user password (hashed and salted, or whatever format Firebase provides to us)
+- Stores user's email (String)
+- Stores user's password (String - hashed and salted, or whatever format Firebase provides to us)
 
 ## Photo
 
@@ -156,7 +160,7 @@ Collaborators:
 ## Add Friend Fragment
 
 Responsibilities:
-- Collect a user input email
+- Collect a user input email (String)
 
 Collaborators:
 - [User](#user)
