@@ -30,6 +30,8 @@ Collaborators:
 - [Habit Progress](#habit-progress)
 
 ## Habit Occurrence
+
+Responsibilities:
 - Maintains what days of the week a habit occurs
   - Day List (array<int>)
 
