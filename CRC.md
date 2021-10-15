@@ -150,6 +150,7 @@ Collaborators:
 
 - [Add Friend Fragment](#add-friend-fragment)
 - [Confirmation Fragment](#confirmation-fragment)
+- [Friendship](#friendship)
 
 ## Habits Fragment
 
