@@ -1,1 +1,1 @@
-[The storyboard in PDF form can be found here.](https://github.com/CMPUT301F21T22/Nabu/blob/teng/design/Storyboard.pdf)
+[The storyboard in PDF form can be found here.](https://github.com/CMPUT301F21T22/Nabu/blob/main/design/Storyboard.pdf)
