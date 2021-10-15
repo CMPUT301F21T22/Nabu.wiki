@@ -159,8 +159,10 @@ Responsibilities:
 - Allows the deletion of existing habits
 
 Collaborators:
+- [Habit](#habit)
 - [Habit List](#habit-list)
 - [Confirmation Fragment](#confirmation-fragment)
+- [Edit Habit Fragment](#edit-habit-fragment)
 
 # Minor UI Fragments
 
