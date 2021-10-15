@@ -6,7 +6,7 @@
 - How to organize work for Part 3
 - Navigating GitHub issues
 - Setting up the Android Studio project
-- Best practices for working on code
+- Best practices for working collaboratively on code
 
 ## Minutes
 
