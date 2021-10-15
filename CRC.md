@@ -66,6 +66,7 @@ Responsibilities:
 - Allows for the deletion of all habits and their habit
   - Reset app
     - [User](#user)
+    - [Confirmation Fragment](#confrimation-fragment)
 
 Collaborators:
 - [Habit Occurrence](#habit-occurrence)
