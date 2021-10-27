@@ -1,7 +1,7 @@
-Find weekly meeting agendas and minutes at [[Meetings]]
+Find weekly meeting agendas and minutes at [[Meetings]].
 
-Find MWF sprint meetings at [[Sprint Meetings]]
+Find stand-up meetings, held each Monday, Wednesday, and Friday, at [[Stand-up Meetings]].
 
-Find T.A. meetings at [[T.A. Meetings]]
+Find meetings with the mentor T.A. at [[T.A. Meetings]].
 
-Find UI [[Mockup]] and [[Storyboard]]
+Find interface [[Mockups|Mockup]] and the [[Storyboard]] at their respective pages.
