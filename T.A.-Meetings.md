@@ -1,5 +1,12 @@
 # Oct. 26, 2021
 
+## Attendees
+- tliu1
+- wigandt
+- jtvuong
+- h1an1
+- amalik2
+
 ## Agenda
 
 - Progress in the last week
