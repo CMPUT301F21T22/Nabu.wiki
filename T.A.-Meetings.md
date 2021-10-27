@@ -8,6 +8,7 @@
 - Work for the next week, and how to assign work going forward
 
 Pre-Meeting Planning:
+
 1 Progress: What have we gotten done.
 - 1.1: If we haven't gotten much done, what is the obstacle? What is stopping us? How can we avoid these in the future?
 
