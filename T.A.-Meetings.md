@@ -28,4 +28,17 @@ Pre-Meeting Planning:
 - 3.2: Lack of communication will likely lead to conflicts in design as we are not discussing it with one another
 - 3.3: If you were struggling and did not tell your team, it is harmful to your team's progress, and takes up more time than if you were to ask your team
 
-Meeting Notes:
+## Assignments:
+
+- wigandt
+  - Continue: #29
+  - New: #10
+- tliu1
+  - New: #22, #26
+- jtvuong
+  - Removed: #10
+  - New: #7
+- hlan1
+  - Continue: #11
+- amalik2
+  - Continue: #9
