@@ -20,3 +20,12 @@ Timezones and timestamps:
 Firestore user data:
 - Before authentication, we'll treat the Firestore as a single user profile
 - **We should design Firestore collection access such that we can modify the paths to accommodate user profiles later**
+
+# Oct. 26, 2021
+
+## Agenda
+
+- Progress in the last week
+- Being transparent with progress on GitHub
+- Issues with communication
+- Work for the next week, and how to assign work going forward
