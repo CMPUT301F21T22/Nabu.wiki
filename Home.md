@@ -4,4 +4,4 @@ Find MWF sprint meetings at [[Sprint Meetings]]
 
 Find T.A. meetings at [[T.A. Meetings]]
 
-Find UI [[Mockups]] and [[Storyboard]]
+Find UI [[Mockup]] and [[Storyboard]]
