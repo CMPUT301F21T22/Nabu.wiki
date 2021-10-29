@@ -1,6 +1,6 @@
-# Oct. 14, 2021
+## Oct. 14, 2021
 
-## Agenda
+### Agenda
 
 - Finalizing Part 2
 - How to organize work for Part 3
@@ -8,7 +8,7 @@
 - Setting up the Android Studio project
 - Best practices for working collaboratively on code
 
-## Minutes
+### Minutes
 
 How do we handle data sync conflicts?
 - We could overwrite based on the most recent data, based on timestamp
@@ -21,16 +21,16 @@ Firestore user data:
 - Before authentication, we'll treat the Firestore as a single user profile
 - **We should design Firestore collection access such that we can modify the paths to accommodate user profiles later**
 
-# Oct. 26, 2021
+## Oct. 26, 2021
 
-## Attendees
+### Attendees
 - tliu1
 - wigandt
 - jtvuong
 - h1an1
 - amalik2
 
-## Pre-Meeting Planning
+### Pre-Meeting Planning
 
 1 Progress: What have we gotten done.
 - 1.1: If we haven't gotten much done, what is the obstacle? What is stopping us? How can we avoid these in the future?
