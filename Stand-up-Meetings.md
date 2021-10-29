@@ -1,4 +1,4 @@
-# Oct. 27, 2021
+## Oct. 27, 2021
 
 tliu1:
   - No blockers
@@ -15,7 +15,7 @@ hlan1:
 amalik2:
   - Midterm today, no other blockers
 
-# Oct. 29, 2021
+## Oct. 29, 2021
 
 tliu1:
   - Progress:
