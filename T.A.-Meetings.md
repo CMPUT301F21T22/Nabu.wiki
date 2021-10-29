@@ -1,20 +1,20 @@
-# Oct. 26, 2021
+## Oct. 26, 2021
 
-## Attendees
+### Attendees
 - tliu1
 - wigandt
 - jtvuong
 - h1an1
 - amalik2
 
-## Agenda
+### Agenda
 
 - Progress in the last week
 - Being transparent with progress on GitHub
 - Issues with communication
 - Work for the next week, and how to assign work going forward
 
-## Assignments:
+### Assignments:
 
 - wigandt
   - Continue: #29
