@@ -127,7 +127,7 @@ Responsibilities:
 - Allows user to edit a habit event after they have done the corresponding habit for that day
 
 Collaborators:
-- [Habit Event}(#habit-event)
+- [Habit Event](#habit-event)
 - [Habit Occurrence](#habit-occurrence)
 - [Habit Progress](#habit-progress)
 - [Habit List](#habit-list)
