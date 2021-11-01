@@ -164,10 +164,30 @@ Collaborators:
 - [Edit Habit Fragment](#edit-habit-fragment)
 
 ## Events Fragment
+
+Responsibilities:
 - Holds the existing list of a habit's events
 - Creates new habit events and stores relevant data
 - Allows the user to edit existing events
 - Allows the deletion of existing events
+
+Collaborators:
+- [Habit Event](#habit-event)
+- [Habit Event List](#habit-event-list)
+- [Edit Habit Event Fragment](#edit-habit-event-fragment)
+
+## Settings Fragment
+
+Responsibilities:
+- Allows the user to log out of their account
+- Allows the user to 'reset' their account by deleting all habits and associated data
+- Handles 'reset,' deleting all habits and associated data when prompted
+
+Collaborators:
+- [Authentication Fragment](#authentication-fragment)
+- [Confirmation Fragment](#confirmation-fragment)
+- [Habit List](#habit-list)
+
 # Minor UI Fragments
 
 ## Add Friend Fragment
