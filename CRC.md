@@ -95,6 +95,18 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 
+## My Card Adapter
+
+Responsibilities:
+- Handles constructing cards representing that day's relevant habits
+  -[My Day Fragment](#my-day-fragment)
+- Changes card contents when clicked on by a user to indicate whether or not a habit has been done that day
+- Detects and relays when a card is clicked to indicate whether or not a habit has been done that day
+  -[My Day Fragment](#my-day-fragment)
+
+Collaborators:
+-[My Day Fragment](#my-day-fragment)
+
 ## User
 
 Responsibilities:
