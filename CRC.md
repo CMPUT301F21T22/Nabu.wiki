@@ -60,15 +60,9 @@ Responsibilities:
   - Edit Habit button
     - [Edit Habit Fragment](#edit-habit-fragment)
   - Delete Habit button
-- Allows for user to add habits to list
-  - [Edit Habit Fragment](#edit-habit-fragment)
 - Organizes list whenever it is updated
   -  sorting the Habits alphabetically
   -  sorting the Habit Event by time
-- Allows for the deletion of all habits and their habit
-  - Reset app
-    - [User](#user)
-    - [Confirmation Fragment](#confrimation-fragment)
 
 Collaborators:
 - [Habit Occurrence](#habit-occurrence)
@@ -97,8 +91,6 @@ Responsibilities:
   - Comments (String)
   - Photo 
   - Location
-- Allows for the removal of an Event from the list
-- Allows for the addition of an Event to the list
 
 Collaborators:
 - [Habit Event](#habit-event)
@@ -131,8 +123,11 @@ Responsibilities:
 - Displays the habits that are relevant to that day
 - Displays the progress of the last week for the habits that are relevant to that day
 - Allows user input to mark if they have done a task or not
+- Creates a habit event when a user confirms they have done the corresponding habit for that day
+- Allows user to edit a habit event after they have done the corresponding habit for that day
 
 Collaborators:
+- [Habit Event}(#habit-event)
 - [Habit Occurrence](#habit-occurrence)
 - [Habit Progress](#habit-progress)
 - [Habit List](#habit-list)
