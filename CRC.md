@@ -163,6 +163,11 @@ Collaborators:
 - [Confirmation Fragment](#confirmation-fragment)
 - [Edit Habit Fragment](#edit-habit-fragment)
 
+## Events Fragment
+- Holds the existing list of a habit's events
+- Creates new habit events and stores relevant data
+- Allows the user to edit existing events
+- Allows the deletion of existing events
 # Minor UI Fragments
 
 ## Add Friend Fragment
