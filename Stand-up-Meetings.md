@@ -43,3 +43,30 @@ amalik2:
     - Almost done with Edit Event Fragment layout
     - Should be done by end of day
   - Work, part-time job
+
+## Nov. 1, 2021
+
+tliu1:
+  - Progress:
+    - Real-time updates for My Day view
+    - Unreliable, so will need rewrite
+  - Midterm today
+
+wigandt:
+  - Progress:
+    - Finished Habits fragment, only missing Firestore integration
+    - Most of Events list card
+  - Blocking on model rewrite
+
+jtvuong:
+  - Internal blockers
+
+hlan1:
+  - Progress:
+    - Interaction logic for My Day fragment
+  - Blocking on model rewrite
+
+amalik2:
+  - Progress:
+    - Layout done, but working on interaction
+  - Part-time work
