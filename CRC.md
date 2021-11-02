@@ -322,6 +322,8 @@ Collaborators:
 Responsibilities:
 - Retrieve event data from database
 - Deposit event data within proper event lists
+- Ensure consistency between database and local data
+- Inform listening objects of changes to the data
 
 Collaborators:
 - [Event](#event)
@@ -332,6 +334,8 @@ Collaborators:
 Responsibilities:
 - Retrieve habit data from database
 - Deposit habit data within proper habit list
+- Ensure consistency between database and local data
+- Inform listening objects of changes to the data
 
 Collaborators:
 - [Event Repository](#event-repository)
@@ -343,12 +347,14 @@ Collaborators:
 Responsibilities:
 - Retrieve User data from database
 - Deposit user data within User object
+- Ensure consistency between database and local data
+- Inform listening objects of changes to the data
 
 Collaborators:
 - [User](#user)
 - [Follower List](#follower-list)
 
-## Event Writer
+## Event Controller
 
 Responsibilities:
 - Update/write event data to userbase
@@ -357,7 +363,7 @@ Collaborators:
 - [Event](#event)
 - [Event List](#event-list)
 
-## Habit Writer
+## Habit Controller
 
 Responsibilities:
 - Update/write habit data to userbase
@@ -367,7 +373,7 @@ Collaborators:
 - [Habit](#habit)
 - [Habit List](#habit-list)
 
-## User Writer
+## User Controller
 
 Responsibilities:
 - Update/write User data to userbase
