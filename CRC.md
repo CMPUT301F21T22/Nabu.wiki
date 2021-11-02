@@ -1,14 +1,38 @@
 # Data Model
 
-## Friendship
+## Follower List
 
 Responsibilities:
-- Tracks the two users who are in a Friendship relationship
-- Friend1(String), user email
-- Friend2(String), friend's email
+- Tracks the other users who the user is following
+  - Following(ArrayList<String>), list of the emails of the users that they are following
+- Tracks the other users who the user has blocked
+  - Blocked(ArrayList<String>), list of the emails of the users that they have blocked
 
 Collaborators:
 - [User](#user)
+
+## Social List Adapter*
+
+Responsibilities:
+- Constructs views that represent a user, their habits, and recent completed habit events
+- Creates and handles a popup menu when the user clicks on a button next to a habit view
+- Allows the user to add an existing habit to their habit list
+
+Collaborators:
+- [Habit](#habit)
+- [Habit List](#habit-list)
+
+Note: May be further split up in the future
+
+Responsibilities:
+- Constructs views that represent a user, their habits, and recent completed habit events
+- Creates and handles a popup menu when the user clicks on a button next to a habit view
+- Allows the user to add an existing habit to their habit list
+
+Collaborators:
+- [Habit](#habit)
+- [Habit List](#habit-list)
+- [Follower List](#follower-list)
 
 ## Habit
 
@@ -70,6 +94,20 @@ Collaborators:
 - [Edit Habit Fragment](#edit-habit-fragment)
 - [User](#user)
 
+## Habit List Adapter
+
+Responsibilities:
+- Constructs cards that represent habits
+- Creates and handles a popup menu when user clicks on button
+- Allows the user to edit existing habit
+- Allows the deletion of existing habit
+- Allows the user to change to a view of a habit's events
+
+Collaborators:
+- [Habit](#habit)
+- [Habit List](#habit-list)
+- [Habit Event List Adapter](#habit-event-list-adapter)
+
 ## Habit Event
 
 Responsibilities:
@@ -94,6 +132,33 @@ Responsibilities:
 
 Collaborators:
 - [Habit Event](#habit-event)
+
+## Habit Event List Adapter
+
+Responsibilities:
+- Constructs cards that displays event elements
+- Creates and handles a popup menu when user clicks on button
+- Allows the user to edit existing event
+- Allows the deletion of existing event
+
+Collaborators:
+- [Habit](#habit)
+- [Habit List](#habit-list)
+- [Habit Event List Adapter](#habit-event-list-adapter)
+
+## My Day Card
+
+Responsibilities:
+- Stores a habit
+  - Habit (habit)
+- Stores a corresponding habit event for each day of the last 7 days
+  - WeekEvents (ArrayList<Event>)
+- Stores a null object on days that events were not completed
+
+Collaborators:
+-[Habit](#habit)
+-[Habit Event](#habit-event)
+-[My Day Fragment](#my-day-fragment)
 
 ## My Card Adapter
 
@@ -147,33 +212,32 @@ Collaborators:
 ## Social Fragment
 
 Responsibilities:
-- Displays the habits of other users that have been allowed by the user, a.k.a. "friends"
-- Allows for the user to add habits from "friends" to their own habits
-- Allows for the user to send a request to be "friends" with another account
-- Displays a list of "friend" requests by other users
-- Allows for user to accept or reject "friend" requests
-- Allows for user to remove "friends"
-- Holds a list of users that are "friends"
+- Displays the habits of other users that are followed by the user
+- Displays the habits of other random users
+- Allows for the user to add habits from others to their own habits
+- Allows for the user to follow or unfollow another account
+- Allows for the user to block or unblock another account
+- Updates relevant data of who the users is following and who is blocked
 
 Collaborators:
-
-- [Add Friend Fragment](#add-friend-fragment)
+- [Follower List](#follower-list)
+- [Social List Adapter](#social-list-adapter)
 - [Confirmation Fragment](#confirmation-fragment)
-- [Friendship](#friendship)
+- [Social Picker](#social-picker)
 
 ## Habits Fragment
 
 Responsibilities:
 - Holds the existing list of habits
 - Create new habits and stores relevant data
-- Allows the user to edit existing habits
-- Allows the deletion of existing habits
+- Handles the display of a list of cards representing the habits
 
 Collaborators:
 - [Habit](#habit)
 - [Habit List](#habit-list)
 - [Confirmation Fragment](#confirmation-fragment)
 - [Edit Habit Fragment](#edit-habit-fragment)
+- [Habit List Adapter](#habit-list-adapter)
 
 ## Events Fragment
 
@@ -250,3 +314,72 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 - [Photo](#photo)
+
+# Database Handling Classes:
+
+## Event Repository
+
+Responsibilities:
+- Retrieve event data from database
+- Deposit event data within proper event lists
+
+Collaborators:
+- [Event](#event)
+- [Event List](#event-list)
+
+## Habit Repository
+
+Responsibilities:
+- Retrieve habit data from database
+- Deposit habit data within proper habit list
+
+Collaborators:
+- [Event Repository](#event-repository)
+- [Habit](#habit)
+- [Habit List](#habit-list)
+
+## User Repository
+
+Responsibilities:
+- Retrieve User data from database
+- Deposit user data within User object
+
+Collaborators:
+- [User](#user)
+- [Follower List](#follower-list)
+
+## Event Writer
+
+Responsibilities:
+- Update/write event data to userbase
+
+Collaborators:
+- [Event](#event)
+- [Event List](#event-list)
+
+## Habit Writer
+
+Responsibilities:
+- Update/write habit data to userbase
+
+Collaborators:
+- [Event Writer](#event-writer)
+- [Habit](#habit)
+- [Habit List](#habit-list)
+
+## User Writer
+
+Responsibilities:
+- Update/write User data to userbase
+
+Collaborators:
+- [User](#user)
+- [Follower List](#follower-list)
+
+## Social Picker
+
+Responsibilities:
+- Creates and stores array of random users from the database
+  - RandomAccounts(ArrayList<String>), list of the emails of the randomly chosen users
+
+Collaborators:
