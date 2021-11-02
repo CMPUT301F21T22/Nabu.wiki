@@ -338,7 +338,6 @@ Responsibilities:
 - Inform listening objects of changes to the data
 
 Collaborators:
-- [Event Repository](#event-repository)
 - [Habit](#habit)
 - [Habit List](#habit-list)
 
@@ -369,7 +368,6 @@ Responsibilities:
 - Update/write habit data to userbase
 
 Collaborators:
-- [Event Writer](#event-writer)
 - [Habit](#habit)
 - [Habit List](#habit-list)
 
