@@ -43,3 +43,28 @@ Firestore user data:
 - 3.1: It's concerning if one does not ask for clarity on other people's code, since that implies they may not be considering the other pieces in the puzzle
 - 3.2: Lack of communication will likely lead to conflicts in design as we are not discussing it with one another
 - 3.3: If you were struggling and did not tell your team, it is harmful to your team's progress, and takes up more time than if you were to ask your team
+
+## Nov, 1, 2021
+
+### Attendees
+- tliu1
+- wigandt
+- h1an1
+- amalik2
+
+### Meeting Docket:
+
+- 1: Review progress
+- 2: Why hasn't progress been made?
+- 3: State of the group
+- 4: Work before Friday
+
+### Minutes:
+
+- jtvuong dropped the class, down to 4 group members
+- tliu1 work on integrating the different branches
+- wigandt working on the tests (both unit and intent)
+- h1an1 create UML diagrams
+- amalik2 working on updating and completing documentation. Checking on UML diagrams and checking them as necessary
+
+
