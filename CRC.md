@@ -84,7 +84,7 @@ Collaborators:
 - [Edit Habit Fragment](#edit-habit-fragment)
 - [User](#user)
 
-## Habit List Adapter
+## Habit Card Adapter
 
 Responsibilities:
 - Constructs cards that represent habits
@@ -123,7 +123,7 @@ Responsibilities:
 Collaborators:
 - [Habit Event](#habit-event)
 
-## Habit Event List Adapter
+## Habit Event Card Adapter
 
 Responsibilities:
 - Constructs cards that displays event elements
@@ -150,13 +150,25 @@ Collaborators:
 -[Habit Event](#habit-event)
 -[My Day Fragment](#my-day-fragment)
 
-## My Card Adapter
+## Complete Card Adapter
 
 Responsibilities:
-- Handles constructing cards representing that day's relevant habits
+- Handles constructing cards representing that day's relevant habits that are complete.
   -[My Day Fragment](#my-day-fragment)
-- Changes card contents when clicked on by a user to indicate whether or not a habit has been done that day
-- Detects and relays when a card is clicked to indicate whether or not a habit has been done that day
+- Changes card when clicked on by a user to indicate a habit has not been done that day
+- Detects and relays when a card is clicked to indicate a habit has not been done that day
+  -[My Day Fragment](#my-day-fragment)
+
+Collaborators:
+-[My Day Fragment](#my-day-fragment)
+
+## Incomplete Card Adapter
+
+Responsibilities:
+- Handles constructing cards representing that day's relevant habits that are incomplete.
+  -[My Day Fragment](#my-day-fragment)
+- Changes card when clicked on by a user to indicate a habit has been done that day
+- Detects and relays when a card is clicked to indicate a habit has been done that day
   -[My Day Fragment](#my-day-fragment)
 
 Collaborators:
@@ -221,6 +233,10 @@ Responsibilities:
 - Holds the existing list of habits
 - Create new habits and stores relevant data
 - Handles the display of a list of cards representing the habits
+- Holds the existing list of a habit's events
+- Creates new habit events and stores relevant data
+- Allows the user to edit existing events
+- Allows the deletion of existing events
 
 Collaborators:
 - [Habit](#habit)
@@ -228,16 +244,6 @@ Collaborators:
 - [Confirmation Fragment](#confirmation-fragment)
 - [Edit Habit Fragment](#edit-habit-fragment)
 - [Habit List Adapter](#habit-list-adapter)
-
-## Events Fragment
-
-Responsibilities:
-- Holds the existing list of a habit's events
-- Creates new habit events and stores relevant data
-- Allows the user to edit existing events
-- Allows the deletion of existing events
-
-Collaborators:
 - [Habit Event](#habit-event)
 - [Habit Event List](#habit-event-list)
 - [Edit Habit Event Fragment](#edit-habit-event-fragment)
@@ -369,6 +375,70 @@ Responsibilities:
 Collaborators:
 - [User](#user)
 - [Follower List](#follower-list)
+
+## Add Event Command
+
+Responsibilities:
+- Calls on controllers to add an event to the database
+
+Collaborators:
+- [Event Controller](#event-controller)
+
+## Add Habit Command
+
+Responsibilities:
+- Calls on controllers to add a habit to the database
+
+Collaborators:
+- [Habit Controller](#habit-controller)
+
+## Add User Command
+
+Responsibilities
+- Calls on controllers to add a user to the database
+
+Collaborators
+- [User Controller](#user-controller)
+
+## Delete Habit Command
+
+Responsibilities:
+- Calls on controllers to delete a habit from the database
+
+Collaborators:
+- [Habit Controller](#habit-controller)
+
+## Delete Event Command
+
+Responsibilities:
+- Calls on controllers to delete an event from the database
+
+Collaborators:
+- [Event Controller](#event-controller)
+
+## Update Habit Command
+
+Responsibilities:
+- Calls on controllers to update a habit in the database
+
+Collaborators:
+- [Habit Controller](#habit-controller)
+
+## Update Event Command
+
+Responsibilities:
+- Calls on controllers to update an event in the database
+
+Collaborators:
+- [Event Controller](#event-controller)
+
+## Update User Command
+
+Responsibilities:
+- Calls on controllers to update a user's information in the database
+
+Collaborators:
+- [Habit Controller](#habit-controller)
 
 ## Social Picker
 
