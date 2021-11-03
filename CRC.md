@@ -5,34 +5,24 @@
 Responsibilities:
 - Tracks the other users who the user is following
   - Following(ArrayList<String>), list of the emails of the users that they are following
-- Tracks the other users who the user has blocked
-  - Blocked(ArrayList<String>), list of the emails of the users that they have blocked
 
 Collaborators:
 - [User](#user)
+- [User Repository](#user-repository)
 
 ## Social List Adapter*
 
 Responsibilities:
 - Constructs views that represent a user, their habits, and recent completed habit events
 - Creates and handles a popup menu when the user clicks on a button next to a habit view
-- Allows the user to add an existing habit to their habit list
-
-Collaborators:
-- [Habit](#habit)
-- [Habit List](#habit-list)
-
-Note: May be further split up in the future
-
-Responsibilities:
-- Constructs views that represent a user, their habits, and recent completed habit events
-- Creates and handles a popup menu when the user clicks on a button next to a habit view
-- Allows the user to add an existing habit to their habit list
+- Allows the user to add an existing habit from another user to their habit list
 
 Collaborators:
 - [Habit](#habit)
 - [Habit List](#habit-list)
 - [Follower List](#follower-list)
+
+Note: May be further split up in the future
 
 ## Habit
 
@@ -202,22 +192,22 @@ Responsibilities:
 - Allows user input to mark if they have done a task or not
 - Creates a habit event when a user confirms they have done the corresponding habit for that day
 - Allows user to edit a habit event after they have done the corresponding habit for that day
+- Displays the habits of other users that are followed by the user
 
 Collaborators:
 - [Habit Event](#habit-event)
 - [Habit Occurrence](#habit-occurrence)
 - [Habit Progress](#habit-progress)
 - [Habit List](#habit-list)
+- [Social List Adapter](#social-list-adapter)
 
 ## Social Fragment
 
 Responsibilities:
-- Displays the habits of other users that are followed by the user
 - Displays the habits of other random users
 - Allows for the user to add habits from others to their own habits
 - Allows for the user to follow or unfollow another account
-- Allows for the user to block or unblock another account
-- Updates relevant data of who the users is following and who is blocked
+- Updates relevant data of who the users is following
 
 Collaborators:
 - [Follower List](#follower-list)
