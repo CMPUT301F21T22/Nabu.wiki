@@ -1,7 +1,19 @@
-Find weekly meeting agendas and minutes at [[Meetings]], and meetings with the mentor T.A. at [[T.A. Meetings]].
+## Meetings
 
-Find stand-up meetings, held each Monday, Wednesday, and Friday, at [[Stand-up Meetings]].
+Weekly sprint meetings: [[Meetings]]
 
-Find interface [[Mockups|Mockup]] and the [[Storyboard]] at their respective pages.
+Meetings with the mentor T.A.: [[T.A. Meetings]]
 
-[[CRC Cards|CRC]] were used as brainstorming for Project Part 2; for current design, see [[UML]]
+Triweekly stand-up meetings: [[Stand-up Meetings]]
+
+## Mockups
+
+Static mockups: [[Mockup]]
+
+Storyboard: [[Storyboard]]
+
+## Object-Oriented Analyssi
+
+CRC Cards: [[CRC]]
+
+UML: [[UML]]
