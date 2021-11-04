@@ -111,6 +111,14 @@ Responsibilities:
 Collaborators:
 - [Photo](#photo)
 
+## Habit Event Comparator
+
+Responsibilities:
+- Compares the dates of two events
+
+Collaborators:
+- [Event](#event)
+
 ## Habit Event List
 
 Responsibilities:
@@ -447,3 +455,80 @@ Responsibilities:
   - RandomAccounts(ArrayList<String>), list of the emails of the randomly chosen users
 
 Collaborators:
+- 
+
+# View Models
+
+## Edit Event View Model
+
+Responsibilities:
+- Handles interactions within the view of the edit event view
+- Updates events based on changes to fields
+
+Collaborators:
+- [Update Event Command](#update-event-command)
+- [Event](#event)
+
+## Edit Habit View Model
+
+Responsibilities:
+- Handles interactions within the view of the edit habit view
+- Updates habits based on changes to fields
+
+Collaborators:
+- [Add Habit Command](#add-habit-command)
+- [Update Habit Command](#update-habit-command)
+- [Habit](#habit)
+- [Occurrence](#occurrence)
+- [User](#user)
+
+## My Day View Model
+
+Responsibilities:
+- Handles interactions within the view of the my day fragment view
+- Creates events and changes habit card contents based on clicks within the view
+
+Collaborators:
+- [Event](#event)
+- [Habit](#habit)
+- [My Day Card](#my-day-card)
+- [User](#user)
+- [Add Event Command](#add-event-command)
+- [Delete Event Command](#delete-event-command)
+
+## Settings View Model
+
+Responsibilities:
+- Handles interactions within the view of the settings fragment view
+- Updates app settings based on clicks within the view
+
+Collaborators:
+- [User Repository] (#user-repository)
+- [User](#user)
+
+## Social View Model
+
+Responsibilities:
+- Handles interactions within the view of the social fragment view
+- Updates user's followers when clicking to add a follow request
+- Updates user's pending followers when clicking to add or reject a follow request
+- Updates habit lists when clicking to add a habit from another user
+
+Collaborators:
+- [User Repository] (#user-repository)
+- [User](#user)
+
+## Habits View Model
+
+Responsibilities:
+- Handles interactions within the view of the habits fragment view
+- Updates habits and events based on interactions
+
+Collaborators:
+- [Event](#event)
+- [Event Chronological Comparator](#event-chronological-comparator)
+- [Habit](#habit)
+- [Habit Card](#habit-card)
+- [User](#user)
+- [Add Event Command](#delete-event-command)
+- [Delete Event Command](#delete-habit-command)
