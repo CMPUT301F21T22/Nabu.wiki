@@ -84,6 +84,16 @@ Collaborators:
 - [Edit Habit Fragment](#edit-habit-fragment)
 - [User](#user)
 
+## Habit Card
+
+Responsibilities:
+- Keeps track of a habit card's data
+- Keeps track of a habit card's state (expanded or not expanded)
+
+Collaborators:
+- [Habit](#habit)
+- [Event](#event)
+
 ## Habit Card Adapter
 
 Responsibilities:
