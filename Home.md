@@ -12,7 +12,7 @@ Static mockups: [[Mockup]]
 
 Storyboard: [[Storyboard]]
 
-## Object-Oriented Analyssi
+## Object-Oriented Analysis
 
 CRC Cards: [[CRC]]
 
