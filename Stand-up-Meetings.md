@@ -70,3 +70,44 @@ amalik2:
   - Progress:
     - Layout done, but working on interaction
   - Part-time work
+
+## Nov. 3, 2021
+
+tliu1:
+  - Progress:
+    - Finished UI work
+
+wigandt:
+  - Progress:
+    - Correcting CRC cards
+    - Tests for data classes
+
+hlan1:
+  - Progress:
+    - None
+
+amalik2:
+  - Progress:
+    - None
+
+## Nov. 5, 2021
+
+tliu1:
+  - Progress:
+    - Documentation for data classes
+    - UML diagrams
+    - Updating mockups and storyboard
+
+wigandt:
+  - Progress:
+    - Improving CRC cards
+    - Intent tests and work on testing model classes
+  - Having trouble with model class tests
+
+hlan1:
+  - Progress:
+    - Javadocs for model methods
+
+amalik2:
+  - Progress:
+    - Javadocs for model classes
