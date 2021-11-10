@@ -44,7 +44,7 @@ Firestore user data:
 - 3.2: Lack of communication will likely lead to conflicts in design as we are not discussing it with one another
 - 3.3: If you were struggling and did not tell your team, it is harmful to your team's progress, and takes up more time than if you were to ask your team
 
-## Nov, 1, 2021
+## Nov, 2, 2021
 
 ### Attendees
 - tliu1
@@ -65,6 +65,24 @@ Firestore user data:
 - tliu1 work on integrating the different branches
 - wigandt working on the tests (both unit and intent)
 - h1an1 create UML diagrams
-- amalik2 working on updating and completing documentation. Checking on UML diagrams and checking them as necessary
+- amalik2 working on updating and completing documentation. Checking on UML diagrams and updating them as necessary
 
+## Nov. 9, 2021
 
+### Attendees
+- tliu1
+- wigandt
+- h1an1
+- amalik2
+
+### Minutes:
+
+- Documentation was lacking, what were the reasons:
+  - hlan1: Responding to comments
+  - amalik2: Was assigned UML, but much was already done
+- Model tests missing:
+  - wigandt: Complexity in direction and tools
+- For next week:
+  - wigandt: Layout and implementation for Social features
+  - hlan1, amalik2: Improve UML
+  - tliu1: Model unit testing
