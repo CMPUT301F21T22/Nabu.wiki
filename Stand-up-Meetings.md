@@ -111,3 +111,21 @@ hlan1:
 amalik2:
   - Progress:
     - Javadocs for model classes
+
+## Nov. 12, 2021
+
+tliu1:
+  - Progress:
+    - Setup for unit testing model
+    - Unit tests for controllers and repositories
+  - Busy with personal matters over the weekend
+
+wigandt:
+  - Progress:
+    - UI design for social features
+  - Busy with assignment and midterms
+
+hlan1:
+  - Progress:
+    - None, but learning UML
+  - Busy with assignments
