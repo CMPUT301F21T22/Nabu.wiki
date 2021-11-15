@@ -4,12 +4,12 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 
 - [x] US 01.01.01
 - [x] US 01.02.01
-- [ ] US 01.03.01
+- [x] US 01.03.01
 - [ ] US 01.04.01
 - [ ] US 01.05.01
 - [x] US 01.06.01
 - [ ] US 01.07.01
-- [ ] US 01.08.01
+- [x] US 01.08.01
 - [ ] US 01.09.01
 - [ ] US 02.01.01
 - [ ] US 02.02.01
