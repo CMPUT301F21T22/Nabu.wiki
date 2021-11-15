@@ -28,3 +28,5 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
     - Start date (NOTE: Setting date doesn't do anything yet): Today (we want to start right away)
     - Occurrence: Free on Tuesday, Thursday, and Weekends, so that's when we'll set aside time for it (US 01.02.01)
     - Shared: off (we want to surprise our friends, let's say)
+
+3. After creating the habit, the user is able to see the habit they just created (US 01.08.01, US 01.03.01)
