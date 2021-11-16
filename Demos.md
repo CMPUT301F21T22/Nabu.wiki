@@ -22,10 +22,10 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 **Person 1:**
 
 1. The user creates a new account (US 03.01.01)
-2. The user goes to the Habits view, and creates a new habit (US 01.01.01)
+2. The user goes to the Habits view and creates a new habit (US 01.01.01)
 
-   The demo user wants to build the habits of reading classical literature, let's say Crime and Punishment, because they want to have something to talk about with their English major friends
-    - Habit title: "Read Crime and Punishment" (US 01.06.01)
+   The demo user wants to build the habits of reading classical literature, let's say Dostoevsky because they want to have something to talk about with their English major friends
+    - Habit title: "Read Dostoevsky" (US 01.06.01)
     - Habit reason: "Discuss with friends" (US 01.06.01)
     - Start date (NOTE: Setting date doesn't do anything yet): Today (we want to start right away)
     - Occurrence: Free on Tuesday, Thursday, and Weekends, so that's when we'll set aside time for it (US 01.02.01)
