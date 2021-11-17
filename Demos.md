@@ -19,9 +19,12 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 
 ### Scenario
 
-**Person 1:**
+**Person 0:**
 
 1. The user creates a new account (US 03.01.01)
+
+**Person 1:**
+
 2. The user goes to the Habits view and creates a new habit (US 01.01.01)
 
    The demo user wants to build the habits of reading classical literature, let's say Dostoevsky because they want to have something to talk about with their English major friends
