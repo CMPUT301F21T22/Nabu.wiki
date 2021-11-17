@@ -86,3 +86,19 @@ Firestore user data:
   - wigandt: Layout and implementation for Social features
   - hlan1, amalik2: Improve UML
   - tliu1: Model unit testing
+
+## Nov. 16, 2021
+
+### Attendees
+- tliu1
+- wigandt
+- h1an1
+- amalik2
+
+### Minutes:
+
+- Work division:
+  - wigandt: UI for Social features
+  - hlan1: maps and location features for habit events
+  - amalik2: photo fragment for habit events
+  - tliu1: reset button, bug fixing, social repository
