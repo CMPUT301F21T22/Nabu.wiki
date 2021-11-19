@@ -4,7 +4,7 @@ Weekly sprint meetings: [[Meetings]]
 
 Meetings with the mentor T.A.: [[T.A. Meetings]]
 
-Biweekly stand-up meetings: [[Stand-up Meetings]]
+Mid-week stand-up meetings: [[Stand-up Meetings]]
 
 ## Mockups
 
