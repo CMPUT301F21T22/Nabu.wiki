@@ -129,3 +129,12 @@ hlan1:
   - Progress:
     - None, but learning UML
   - Busy with assignments
+
+## Nov. 19, 2021
+
+tliu1:
+  - Progress:
+    - Reset user command
+    - UI-related bug fixes
+  - No blockers
+
