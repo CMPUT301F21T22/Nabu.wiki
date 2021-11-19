@@ -138,3 +138,7 @@ tliu1:
     - UI-related bug fixes
   - No blockers
 
+hlan1:
+  - Progress:
+    - Working through a tutorial on using map fragments
+  - Encountering errors
