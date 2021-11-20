@@ -142,3 +142,8 @@ hlan1:
   - Progress:
     - Working through a tutorial on using map fragments
   - Encountering errors
+
+wigandt:
+  - Progress:
+    - Adapters and layouts
+  - No blockers
