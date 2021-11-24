@@ -105,6 +105,14 @@ Firestore user data:
 
 ## Nov 23, 2021
 
+### Attendees
+
+- tliu1
+- wigandt
+- amalik2
+
+### Minutes:
+
 - Stick to current design for now, a week left
 - Finish up required code features
 - UML, Documentation, and the process is just as important as the code
