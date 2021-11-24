@@ -102,3 +102,39 @@ Firestore user data:
   - hlan1: maps and location features for habit events
   - amalik2: photo fragment for habit events
   - tliu1: reset button, bug fixing, social repository
+
+## Nov 23, 2021
+
+### Attendees
+- tliu1
+- wigandt
+- amalik2
+
+### TA Minutes
+- Need to focus on the process
+- Rearrange elements
+- Updates on work by members
+- Focus on completing requirements and wiki elements, not polish the code until we are done
+- Afterwards could use changes to UI.
+
+### Team Minutes:
+- Stick to current design for now, a week left
+- Finish up required code features
+- UML, Documentation, and the process is just as important as the code
+- Tests Tests Tests
+
+- Work Division:
+
+- wigandt
+  - Finishing viewmodel and fragment editing for socialfragment and mydayfragment
+  - Work on intent tests
+  - Write script for Demo
+  - Update CRC cards
+- tliu1
+  - Take over photo and geolocation features
+  - If possible, work on Java Docs
+  - Update mockup and storyboard
+- amalik2
+  - Revising UML and combining diagrams
+  - Work on presentation for demo
+  
