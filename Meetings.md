@@ -103,7 +103,7 @@ Firestore user data:
   - amalik2: photo fragment for habit events
   - tliu1: reset button, bug fixing, social repository
 
-## Nov 23, 2021
+## Nov. 23, 2021
 
 ### Attendees
 
@@ -117,3 +117,17 @@ Firestore user data:
 - Finish up required code features
 - UML, Documentation, and the process is just as important as the code
 - Tests Tests Tests
+
+## Nov. 25, 2021
+
+### Attendees
+
+- tliu1
+- wigandt
+- amalik2
+- zhekai1
+- vanbibbe
+- hlan1
+
+### Minutes:
+
