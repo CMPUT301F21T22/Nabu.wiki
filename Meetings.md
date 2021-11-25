@@ -131,3 +131,15 @@ Firestore user data:
 
 ### Minutes:
 
+- vanbibbe:
+  - Update mockups, finish by Saturday evening
+- zhekai1:
+  - Model tests, finish by Friday evening
+- amalik2, hlan1:
+  - Product Backlog, action sequences and postconditions
+- wigandt:
+  - Intent testing for new user stories, done by Friday evening
+- tliu1:
+  - Minor UI tweaks, Javadocs, UML
+
+- New time for stand-up meetings: 12:00 AM, every day until Monday
