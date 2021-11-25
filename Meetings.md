@@ -139,7 +139,8 @@ Firestore user data:
   - Product Backlog, action sequences and postconditions
 - wigandt:
   - Intent testing for new user stories, done by Friday evening
+  - Demo script
 - tliu1:
   - Minor UI tweaks, Javadocs, UML
-
 - New time for stand-up meetings: 12:00 AM, every day until Monday
+- Demo work on Sunday, Monday, Tuesday morning
