@@ -142,5 +142,5 @@ Firestore user data:
   - Demo script
 - tliu1:
   - Minor UI tweaks, Javadocs, UML
-- New time for stand-up meetings: 12:00 AM, every day until Monday
+- New time for stand-up meetings: 12:00 noon, every day until Monday
 - Demo work on Sunday, Monday, Tuesday morning
