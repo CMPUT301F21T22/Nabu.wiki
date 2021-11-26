@@ -168,7 +168,6 @@ amalik2:
     - None
   - Current:
     - User stories should be completed by tonight
-  - 
 
 zhekai1:
   - Progress:
