@@ -8,8 +8,6 @@ Mid-week stand-up meetings: [[Stand-up Meetings]]
 
 ## Mockups
 
-Static mockups: [[Mockup]]
-
 Storyboard: [[Storyboard]]
 
 ## Object-Oriented Analysis
