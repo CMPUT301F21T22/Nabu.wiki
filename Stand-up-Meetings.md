@@ -152,3 +152,32 @@ amalik2:
   - Progress:
     - None
   - No blockers
+
+## Nov. 26, 2021
+
+tliu1:
+  - Progress:
+    - Reviewed and added Javadocs
+    - UI Tweaks
+  - Current:
+    - UML
+  - No blockers
+
+amalik2:
+  - Progress:
+    - None
+  - Current:
+    - User stories should be completed by tonight
+  - 
+
+zhekai1:
+  - Progress:
+    - Finished RejectCommandTest
+  - Current:
+    - Debugging sign-up bug
+  - No blockers
+
+vanbibbe:
+  - Current:
+    - Storyboard
+  - No blockers
