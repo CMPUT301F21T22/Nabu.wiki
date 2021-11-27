@@ -54,7 +54,8 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 11. Now, let's say our schedule changes, and we can no longer read on Tuesdays. We'll edit the habit to remove Tuesdays. Returning to the My Day page, we see the habit no longer shows up, since it isn't due today (US 01.04.01)
 12. Finally, we can delete the habit (US 01.05.01)
 
-## Nov. 16, 2021 Demo
+## Nov. 29, 2021 Demo
+
 Script v1:
 Person 1: Hello ladies, gentlemen, and fairest of folk. We are the development team of an app called Nabu, an app that will keep track of and help you complete your habits.
 
