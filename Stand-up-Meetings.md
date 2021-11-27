@@ -164,10 +164,9 @@ tliu1:
   - No blockers
 
 amalik2:
-  - Progress:
-    - None
   - Current:
     - User stories should be completed by tonight
+  - Other assignments blocking
 
 zhekai1:
   - Progress:
@@ -180,3 +179,32 @@ vanbibbe:
   - Current:
     - Storyboard
   - No blockers
+
+## Nov. 27, 2021
+
+tliu1:
+  - Progress:
+    - UML
+  - Current:
+    - Product backlog changes
+  - No blockers
+
+amalik2:
+  - Progress:
+  - Current:
+
+zhekai1:
+  - Progress:
+  - Current:
+
+vanbibbe:
+  - Progress:
+  - Current:
+
+hlan1:
+  - Progress:
+  - Current:
+
+wigandt:
+  - Progress:
+  - Current:
