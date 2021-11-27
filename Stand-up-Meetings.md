@@ -189,22 +189,17 @@ tliu1:
     - Product backlog changes
   - No blockers
 
-amalik2:
-  - Progress:
-  - Current:
-
-hlan1:
-  - Progress:
-  - Current:
-
-zhekai1:
-  - Progress:
-  - Current:
-
 vanbibbe:
-  - Progress:
   - Current:
+    - Finishing up storyboard changes
+  - Will work on:
+    - Script
+  - No blockers
 
 wigandt:
   - Progress:
+    - Script draft 1
+    - Data tests
   - Current:
+    - Intent tests for social features
+  - No blockers
