@@ -165,7 +165,7 @@ tliu1:
 
 amalik2:
   - Current:
-    - User stories should be completed by tonight
+    - Product backlog changes should be completed by tonight
   - Other assignments blocking
 
 zhekai1:
@@ -193,15 +193,15 @@ amalik2:
   - Progress:
   - Current:
 
+hlan1:
+  - Progress:
+  - Current:
+
 zhekai1:
   - Progress:
   - Current:
 
 vanbibbe:
-  - Progress:
-  - Current:
-
-hlan1:
   - Progress:
   - Current:
 
