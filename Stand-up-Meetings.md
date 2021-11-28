@@ -203,3 +203,36 @@ wigandt:
   - Current:
     - Intent tests for social features
   - No blockers
+
+## Nov. 28, 2021
+
+tliu1:
+  - Progress:
+    - Product backlog changes
+  - Current:
+    - Review storyboards
+    - Review intent tests
+  - Assignments in other classes
+
+wigandt:
+  - Progress:
+    - Finished intent tests
+  - Current:
+    - Record videos for demo
+    - CRC cards
+  - Tests in other classes
+
+vanbibbe:
+  - Progress:
+    - Working and revising storyboards
+  - Current:
+    - Revising storyboard
+    - Working on demo
+  - No blockers
+
+zhekai1:
+  - Progress:
+    - Completed product backlog changes
+  - Current:
+    - Attempt to update authentication UI & intent tests for custom login/register view
+  - No blockers
