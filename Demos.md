@@ -139,3 +139,4 @@ Person 5: And they’ve been added to the list of users we’re following. If yo
 Person 6: Moving back to your my day page, below the habits set for that day you can see the habits of others that you are following. As you can see their habit information is similar to what ours was on the page, except for also displaying the reason, this way you can see how others are progressing with their habits and take inspiration from them.
 
 Person 1: And that’s what we want Nabu to do for you and/or your customers. Drive you to complete your habits, assist you in keeping track of and recording your goals and achievements, and inspire you to push yourself further. We at the Nabu development team thank you for your consideration and hope that our app can become a habit of yours.
+
