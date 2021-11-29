@@ -1,14 +1,240 @@
 # Data Model
 
-## Follower List
+## Event
 
 Responsibilities:
-- Tracks the other users who the user is following
-  - Following(ArrayList<String>), list of the emails of the users that they are following
+- Gathers details of user's Event
+  - id (String)
+  - date (Date)
+  - comments (String)
+  - photoPath (String)
+  - location (LatLngPoint)
 
 Collaborators:
+- [LanLngPoint](#latLngPoint)
+
+## Event Chronological Comparator
+
+Responsibilities:
+- Compares two events in chronological order
+  - dateComparator (Comparator<Date>)
+  - eventComparator (Comparator<Event>)
+
+Collaborators:
+- [Event](#event)
+
+## Habit
+
+Responsibilities:
+- Maintain details of a habit
+  - id (String)
+  - title (String)
+  - reason (String)
+  - start Date (Date)
+  - occurrence (Occurrence)
+  - events (List<String>)
+  - shared (boolean)
+
+Collaborators:
+- [Event](#event)
+- [Occurrence](#occurrence)
+
+## Habit Card
+
+Responsibilities:
+- Keeps track of a habit card's data
+  - habit (Habit)
+  - events (List<Event>)
+- Keeps track of a habit card's state (expanded or not expanded)
+  - expanded (boolean)
+
+Collaborators:
+- [Habit](#habit)
+- [Event](#event)
+
+## LatLngPoint
+
+Responsibilities:
+- Stores a latitude and longitude
+  - latitude (double)
+  - longitude (double)
+
+Collaborators:
+-
+
+## My Day Card
+
+Responsibilities:
+- Stores a habit
+  - Habit (habit)
+- Stores a corresponding Event for each day of the last 7 days
+  - events (Event[])
+- Stores a null object on days that events were not completed
+
+Collaborators:
+-[Habit](#habit)
+-[Event](#event)
+
+## My Day User Card
+
+Responsibilities:
+- Stores a user
+  - user (User)
+- Stores user’s corresponding habits
+  - userHabits (List<MyDayCard>
+
+Collaborators:
+-[User](#user)
+-[MyDayCard](#my-day-card)
+## Occurrence
+
+Responsibilities:
+- Maintains what days of the week a habit occurs
+  - onSunday (boolean)
+  - onMonday (boolean)
+  - onTuesday (boolean)
+  - onWednesday (boolean)
+  - onThursday (boolean)
+  - onFriday (boolean)
+  - onSaturday (boolean)
+
+Collaborators:
+- 
+
+## User
+
+Responsibilities:
+- Stores user's information
+  - id (String)
+  - email (String)
+  - habits (List<String>)
+  - following (List<String>)
+  - requests (List<String>)
+
+Collaborators:
+- 
+
+#Dialog
+
+## Date Picker Fragment
+
+Responsibilities:
+- Handles the calendar dialog
+  - initial (Date)
+  - callback (Callback)
+  - calendar (Calendar)
+
+Collaborators:
+- 
+
+## Edit Event Fragment
+
+Responsibilities:
+- Handles the fragment for editing events, and user actions done within that fragment
+  - TAG (String)
+  - ARG_EVENT (String)
+  - dateFormat (DateFormat)
+  - takePhotoLauncher
+  - viewModel (EditEventViewModel
+  - binding (FragmentEditEventBinding)
+
+Collaborators:
+- [Event](#event)
+- [Edit Event View Model](#edit-event-view-model)
+- [LatLngPoint](#latlngpoint)
+- [Date Picker Fragment](#date-picker-fragment)
+- [Location Picker Fragment](#location-picker-fragment)
+
+## Edit Event View Model
+
+Responsibilities:
+- Handles interactions within the view of the edit event view
+- Updates events based on changes to fields
+  - saved (MutableLiveData<Boolean>)
+  - date (MutableLiveData<Date>)
+  - comment (MutableLiveData<String>)
+  - photoPath (MutableLiveData<String>)
+  - location (MutableLiveData<LatLngPoint>)
+  - localPhotoPath (Uri)
+
+Collaborators:
+- [Update Event Command](#update-event-command)
+- [Upload Local Photo Command](#upload-local-photo-command)
+- [LatLngPoint](#latlngpoint)
+- [Event](#event)
+
+## Edit Habit Fragment
+
+Responsibilities:
+- Allows user input to edit habit details
+  - TAG (String)
+  - ARG_USER (String)
+  - ARG_HABIT (String)
+  - dateFormat (DateFormat)
+  - viewModel (EditHabitViewModel)
+  - binding (FragmentEditHabitBinding)
+
+- Performs validation of the habit details
+  - Ensure Title is less than 20 characters
+  - Ensure Reason is less than 30 characters
+  - Ensure Start date is valid
+
+Collaborators:
+- [Habit](#habit)
+- [Habit Occurrence](#habit-occurrence)
 - [User](#user)
-- [User Repository](#user-repository)
+- [Date Picker Fragment](#date-picker-fragment)
+- [Edit Habit View Model](#edit-habit-view-model)
+
+## Edit Habit View Model
+
+Responsibilities:
+- Handles interactions within the view of the edit habit view
+- Updates habits based on changes to fields
+  - saved (MutableLiveData<Boolean>)
+  - title (MutableLiveData<String>)
+  - reason (MutableLiveData<String>)
+  - startDate (MutableLiveData<Date>)
+  - onSunday (MutableLiveData<Boolean>)
+  - onMonday (MutableLiveData<Boolean>)
+  - onTuesday (MutableLiveData<Boolean>)
+  - onWednesday (MutableLiveData<Boolean>)
+  - onThursday (MutableLiveData<Boolean>)
+  - onFriday (MutableLiveData<Boolean>)
+  - onSaturday (MutableLiveData<Boolean>)
+  - events (List<String>)
+  - shared (MutableLiveData<Boolean>)
+  - currentUser (User)
+
+
+Collaborators:
+- [Add Habit Command](#add-habit-command)
+- [Update Habit Command](#update-habit-command)
+- [Habit](#habit)
+- [Occurrence](#occurrence)
+- [User](#user)
+
+## Follow Request Fragment
+
+Responsibilities:
+- Creates and handles a card representing a request to follow a user
+  - callback (CallBack)
+  - binding (DialogNewFollowRequestBinding)
+
+Collaborators:
+- 
+
+## Location Picker Fragment
+
+Responsibilities:
+- Creates and handles the fragment where the user chooses a location
+  - fragment (SupportMapFragment)
+  - callback (CallBack)
+  - launcher (ActivityResultLauncher<String>)
+  - location (LatLng)
+  - map (GoogleMap)
+
+Collaborators:
 
 ## Social List Adapter*
 
@@ -24,76 +250,6 @@ Collaborators:
 
 Note: May be further split up in the future
 
-## Habit
-
-Responsibilities:
-- Maintain details of a habit
-  - Title (String)
-  - Reason (String)
-  - Start Date (Date)
-  - What days of the week (String)
-    - [Habit Occurrence](#habit-occurrence)
-
-Open the Habit: 
-- View Event
-  - [Habit Event List](#habit-event-list)
-
-Collaborators:
-- [Habit Event](#habit-event)
-- [Habit Occurrence](#habit-occurrence)
-- [Habit Progress](#habit-progress)
-
-## Habit Occurrence
-
-Responsibilities:
-- Maintains what days of the week a habit occurs
-  - Day List (array<int>)
-
-Collaborators:
-- [Habit](#habit)
-
-## Habit Progress
-Responsibility:
-- Tracks how closely a user is following the plans for a habit
-
-Collaborators:
-- [Habit Occurrence](#habit-occurrence)
-
-## Habit List
-
-Responsibilities:
-- Stores a list of habits to display separately
-  - Title (String)
-  - Reason (String)
-  - Start date (Date)
-  - what days of the week (String)
-    - [Habit Occurrence](#habit-occurrence)
-- Overflow menu
-  - View Event button
-    - [Habit Event List](#habit-event-list)
-  - Edit Habit button
-    - [Edit Habit Fragment](#edit-habit-fragment)
-  - Delete Habit button
-- Organizes list whenever it is updated
-  -  sorting the Habits alphabetically
-  -  sorting the Habit Event by time
-
-Collaborators:
-- [Habit Occurrence](#habit-occurrence)
-- [Habit Event List](#habit-event-list)
-- [Edit Habit Fragment](#edit-habit-fragment)
-- [User](#user)
-
-## Habit Card
-
-Responsibilities:
-- Keeps track of a habit card's data
-- Keeps track of a habit card's state (expanded or not expanded)
-
-Collaborators:
-- [Habit](#habit)
-- [Event](#event)
-
 ## Habit Card Adapter
 
 Responsibilities:
@@ -108,39 +264,6 @@ Collaborators:
 - [Habit List](#habit-list)
 - [Habit Event List Adapter](#habit-event-list-adapter)
 
-## Habit Event
-
-Responsibilities:
-- Gathers details of user's habit event
-  - Event Date(Date)
-  - Comments (String)
-  - Photo
-    - [Photo](#photo)
-  - Location
-
-Collaborators:
-- [Photo](#photo)
-
-## Habit Event Comparator
-
-Responsibilities:
-- Compares the dates of two events
-
-Collaborators:
-- [Event](#event)
-
-## Habit Event List
-
-Responsibilities:
-- Stores a list of Events of a Habit in the order of their creation (String)
-  - Event Date (String)
-  - Comments (String)
-  - Photo 
-  - Location
-
-Collaborators:
-- [Habit Event](#habit-event)
-
 ## Habit Event Card Adapter
 
 Responsibilities:
@@ -153,20 +276,6 @@ Collaborators:
 - [Habit](#habit)
 - [Habit List](#habit-list)
 - [Habit Event List Adapter](#habit-event-list-adapter)
-
-## My Day Card
-
-Responsibilities:
-- Stores a habit
-  - Habit (habit)
-- Stores a corresponding habit event for each day of the last 7 days
-  - WeekEvents (ArrayList<Event>)
-- Stores a null object on days that events were not completed
-
-Collaborators:
--[Habit](#habit)
--[Habit Event](#habit-event)
--[My Day Fragment](#my-day-fragment)
 
 ## Complete Card Adapter
 
@@ -191,17 +300,6 @@ Responsibilities:
 
 Collaborators:
 -[My Day Fragment](#my-day-fragment)
-
-## User
-
-Responsibilities:
-- Stores user's email (String)
-- Stores user's password (String - hashed and salted, or whatever format Firebase provides to us)
-
-## Photo
-
-Responsibilities:
-- Maintains data for a digital image
 
 # Primary UI Fragments
 
@@ -280,7 +378,7 @@ Collaborators:
 
 # Minor UI Fragments
 
-## Add Friend Fragment
+## Add Follower Fragment
 
 Responsibilities:
 - Collect a user input email (String)
