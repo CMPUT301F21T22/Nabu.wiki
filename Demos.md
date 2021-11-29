@@ -56,6 +56,8 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 
 ## Nov. 29, 2021 Demo
 
+**IMPORTANT:** For collaborative drafting of the Demo, visit this link: https://docs.google.com/document/d/11LBliOWonLTGYHSlNyPC6wTXiyok9aggWjaHi2TvxQ0/edit?usp=sharing
+
 Person 1: Hello everyone! In this busy world, it’s tough to start or be on track with habits because, at the end of the day, we still don’t have time for ourselves. So, we present you - NABU, an app to keep you on top of your habits until they become a routine. With daily statistics showing progress to keep that motivation going to check up on what your friends are doing, Nabu has got you covered. 
 
 [Begin login, use (Demo_email_1)]
