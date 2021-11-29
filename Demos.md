@@ -132,11 +132,16 @@ Person 5: As soon as another accepts your follow request, you can view their pub
 
 [Accept following request]
 
-Person 5: And they’ve been added to the list of users we’re following. If you want to stop following someone, you only need to simply press the unfollow button next to their email.
+Person 5: And they’ve been added to the list of users we’re following.
 
-[Press unfollow button]
+[Go to my day page]
 
 Person 6: Moving back to your my day page, below the habits set for that day you can see the habits of others that you are following. As you can see their habit information is similar to what ours was on the page, except for also displaying the reason, this way you can see how others are progressing with their habits and take inspiration from them.
+
+[Go to social page
+Person 6: If you want to stop following someone, you only need to simply press the unfollow button next to their email.
+
+[Press unfollow button, logout]
 
 Person 1: And that’s what we want Nabu to do for you and/or your customers. Drive you to complete your habits, assist you in keeping track of and recording your goals and achievements, and inspire you to push yourself further. We at the Nabu development team thank you for your consideration and hope that our app can become a habit of yours.
 
