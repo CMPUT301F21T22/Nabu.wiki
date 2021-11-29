@@ -58,6 +58,8 @@ This is the demo for features implemented as part of the Part 3 Checkpoint. The 
 
 **IMPORTANT:** For collaborative drafting of the Demo, visit this link: https://docs.google.com/document/d/11LBliOWonLTGYHSlNyPC6wTXiyok9aggWjaHi2TvxQ0/edit?usp=sharing
 
+### Draft 1
+
 Person 1: Hello everyone! In this busy world, it’s tough to start or be on track with habits because, at the end of the day, we still don’t have time for ourselves. So, we present you - NABU, an app to keep you on top of your habits until they become a routine. With daily statistics showing progress to keep that motivation going to check up on what your friends are doing, Nabu has got you covered. 
 
 [Begin login, use (Demo_email_1)]
@@ -147,3 +149,129 @@ Person 6: If you want to stop following someone, you only need to simply press t
 
 Person 1: And that’s what we want Nabu to do for you and/or your customers. Drive you to complete your habits, assist you in keeping track of and recording your goals and achievements, and inspire you to push yourself further. We at the Nabu development team thank you for your consideration and hope that our app can become a habit of yours.
 
+### Draft 2
+
+Person 1: Hello everyone! In this busy world, it can be tough to develop new habits and stick to them. In order to help, we present Nabu, an app to help track and keep your motivation going when developing any new habit.
+
+Person 1: To start, you just need to download the app and sign in. Signing in with your email address is necessary, and keeps your data on the cloud and synced across multiple devices.
+
+Person 1: Let’s sign in to Cassy’s account to show you around:
+
+(Video 1)
+- Log in with the existing account of a person named Cassy
+- Ends: My Day page with existing habits
+  - Existing demo habits:
+    - Title: Feed Fish \
+      Reason: Nemo needs his food \
+      Due: Every Day \
+      Completed
+    - Title: Water Plants \
+      Reason: They’re alive too \
+      Due: Tuesday, Thursday, and Weekends \
+      Incomplete
+
+Person 2: When you sign in, you will be greeted with the My Day page. Here, you will find all the habits that are due today, along with an intuitive tracker that shows you how effectively you have been sticking to the habit in the past week. Today, we can see that Cassy has already fed her fish, but hasn’t yet watered her plants. In fact, if we look at the tracker here, it doesn’t look like Cassy’s doing so well with watering her plants.
+
+Person 2: Now, Cassy has actually just joined a book club, and the club is reading Dracula, a classic. She wants to make reading Dracula a habit. Let’s add a new habit.
+
+(Video 2)
+- Navigate from My Day page to Habits page
+- Press on the New Habit button
+- Types “Read Dracula” into Habit Title field
+- Types “Book club” into Reason field
+- Ends: Habit Editor dialog
+
+Person 2: When adding a new habit, you can specify which days of the week the habit is due, and on what date to start. This affects whether or not the habit shows up on the My Day page. Cassy is pretty busy, so she’s only going to be able to make time for reading on Tuesdays and Thursdays.
+
+(Video 3)
+- Set occurrence to Tuesday, Thursday
+- Set Start Date to Today
+
+Person 2: When she presses the save button, we see it added to the list of habits.
+
+(Video 4)
+- Save and close to Habits page
+- Ends: Habits page
+
+Person 3: Now, Cassy has already done her reading for today. Let’s return to the My Day page to mark it as complete.
+
+(Video 5)
+- Return to My Day page
+- Click on “Read Dracula”
+- Ends: With Edit Event snackbar showing
+
+Person 3: The moment you mark a habit as complete, an event is created and attached to that habit. These individual events hold the date on which the habit was completed, and optional information, like a comment, a photograph, and a location. Let’s edit the event we just created.
+
+(Video 6)
+- Click on Edit Event button
+- Ends: Edit Event dialog
+
+Person 3: Let’s say Cassy just read Chapter 1, and she did so at her home in South Edmonton.
+
+(Video 7)
+- Types “Chapter 1” into Comment
+- Adds current phone location (South Edmonton) for location
+- Ends: Edit Event dialog
+
+Person 4: Now, let’s say Cassy wants to take a photo to commemorate the occasion. If we tap on the Add Photo button, a camera will open within the app.
+
+(Video 8)
+- Presses on Add Photo button
+- Takes a photo
+- Confirms the capture
+- Ends: Edit Event dialog
+
+Person 4: When we come back, we see the icon has been updated with the photo we just took. Let’s save the changes we’ve made.
+
+(Video 9)
+- Save and close to My Day page
+- Ends: My Day page
+
+Person 4: If we return to the Habits page, we can reminisce about our past habits. Let’s take a look at her fish feeding.
+
+(Video 10)
+- Presses on “Feed Fish”
+- Scrolls down to show demo events with location and photo
+- Ends: Habits page with habit expanded
+
+Person 4: Here, we see a complete record of the habit, including comments, photos, and locations. Events can also be edited or deleted from this screen.
+
+(Video 11)
+- Presses on overflow menu of a demo event
+- Presses on Delete Event
+- Presses on Delete
+- Ends: Habits page with habit expanded
+
+Person 5: Nabu also lets you follow other users, share your habit progress, and view the progress of users you follow. Let’s send a follow request to one of Cassy’s friends, Olivia.
+
+(Video 12)
+- Navigate from Habits page to Social page
+- Send Request button
+- Types “olivia@noncemail.com” into Email field
+- Ends: Social page
+
+Person 5: In order to protect users’ privacy, each follow request must be approved by the receiving user. When Olivia approves the request from her device, we see her email appear on the list of people we’re following.
+
+(Video 13)
+- Show “olivia@noncemail.com” following card appear
+- Ends: Social page
+
+Person 6: When we return to the My Day page now…
+ 
+(Video 14)
+- Navigate from Social page to My Day page
+- Ends: My Day page
+
+Person 6: … We can see Olivia’s public habits, and the progress tracker for each. For privacy reasons, individual events, including comments, photos, and locations, aren’t shown to followers.
+
+Person 6: When we’re no longer interested in seeing Olivia’s habits, we can simply return to the Social page, and press the unfollow button.
+
+(Video 15)
+- Navigate from My Day page to Social page
+- Press on Unfollow button on “olivia@noncemail.com” following card
+- Navigate from Social page to My Day page
+- Ends: My Day page
+
+Person 6: When we return to the My Day page, we no longer see her habits.
+
+Person 6: And that’s Nabu for you: an app to drive you to complete your habits, and assist you in keeping track of your progress. Use it by yourself, or while following family and friends to keep each other accountable. We at Nabu’s development team thank you for your consideration and hope that our app can become a habit of yours.
